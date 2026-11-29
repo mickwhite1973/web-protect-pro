@@ -1,5 +1,5 @@
 {
-  "version": "2.0.10.0",
-  "downloadUrl": "https://download.lexandwhitestudios.com/windows/v2.0.10.0/WebStudio.Package_2.0.10.0_x64.msix",
-  "notes": "Web Privacy Pro v2.0.10.0 includes the current activation, licensing, privacy, browsing, capture and sharing improvements."
+  "version": "2.0.23.0",
+  "downloadUrl": "https://download.lexandwhitestudios.com/windows/v2.0.23.0/WebStudio.Package.Direct_2.0.23.0_x64.msix",
+  "notes": "Web Privacy Pro v2.0.23.0 improves website location permissions, adds management of allowed location sites, refines privacy controls and reduces repeated promotional popups on supported websites."
 }
